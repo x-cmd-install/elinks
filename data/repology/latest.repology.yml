@@ -1,14 +1,52 @@
-- repo: nix_stable_25_11
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: elinks
+  binnames:
+    - elinks
+    - elinks-data
+    - elinks-doc
   visiblename: elinks
   version: 0.18.0
+  origversion: 0.18.0-1
+  status: outdated
+  maintainers:
+    - aelmahmoudy@users.sourceforge.net
+  categories:
+    - web
+- repo: pclinuxos
+  srcname: elinks
+  visiblename: elinks
+  version: 0.11.7
+  origversion: 0.11.7-1pclos2012
+  status: outdated
+  summary: Lynx-like text WWW browser
+  categories:
+    - Networking/WWW
+- repo: gnuguix
+  srcname: elinks
+  binname: elinks
+  visiblename: elinks
+  version: 0.19.1
   origversion: null
   status: outdated
-  summary: Full-featured text-mode web browser
-  maintainers:
-    - iblech@speicherleck.de
+  summary: Advanced text mode web browser
+- repo: gobolinux
+  srcname: Elinks
+  visiblename: Elinks
+  version: 0.11.7
+  origversion: null
+  status: outdated
+  summary: An enhanced version of Links, a text-based web browser
   licenses:
-    - GPL-2.0
+    - GNU General Public License version 2
+- repo: haikuports_master
+  srcname: www-client/elinks
+  visiblename: www-client/elinks
+  version: 0.19.1
+  origversion: null
+  status: outdated
+  categories:
+    - www-client
 - repo: raspbian_oldstable
   subrepo: main
   srcname: elinks
@@ -24,21 +62,41 @@
     - aelmahmoudy@users.sourceforge.net
   categories:
     - web
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: kali_rolling
+  subrepo: main
   srcname: elinks
   binnames:
     - elinks
     - elinks-data
     - elinks-doc
   visiblename: elinks
-  version: 0.13.2
-  origversion: 0.13.2-1
+  version: 0.19.1
+  origversion: 0.19.1-2.1
   status: outdated
   maintainers:
     - aelmahmoudy@users.sourceforge.net
   categories:
     - web
+- repo: kiss_community
+  subrepo: community
+  srcname: elinks
+  visiblename: elinks
+  version: 0.19.1
+  origversion: null
+  status: outdated
+  maintainers:
+    - ben@bvnf.space
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: elinks
+  binname: elinks
+  visiblename: elinks
+  version: 0.20.0
+  origversion: 0.20.0-2
+  status: outdated
+  summary: Advanced feature-rich text-mode web browser
+  licenses:
+    - GPL-2.0-only
 - repo: almalinux_8
   subrepo: PowerTools
   srcname: elinks
@@ -66,73 +124,73 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: alpine_3_18
+  subrepo: main
+  srcname: elinks
+  binname: elinks-doc
+  visiblename: elinks-doc
+  version: 0.16.1.1
+  origversion: 0.16.1.1-r0
+  status: outdated
+  summary: Advanced and well-established feature-rich text mode web browser (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
+- repo: alpine_3_18
+  subrepo: main
+  srcname: elinks
+  binname: elinks-lang
+  visiblename: elinks-lang
+  version: 0.16.1.1
+  origversion: 0.16.1.1-r0
+  status: outdated
+  summary: Languages for package elinks
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
+- repo: alpine_3_19
+  subrepo: main
+  srcname: elinks
+  binname: elinks
+  visiblename: elinks
+  version: 0.16.1.1
+  origversion: 0.16.1.1-r0
+  status: outdated
+  summary: Advanced and well-established feature-rich text mode web browser
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
+- repo: alpine_3_19
+  subrepo: main
+  srcname: elinks
+  binname: elinks-doc
+  visiblename: elinks-doc
+  version: 0.16.1.1
+  origversion: 0.16.1.1-r0
+  status: outdated
+  summary: Advanced and well-established feature-rich text mode web browser (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
+- repo: raspbian_stable
+  subrepo: main
   srcname: elinks
   binnames:
     - elinks
     - elinks-data
     - elinks-doc
   visiblename: elinks
-  version: 0.19.1
-  origversion: 0.19.1-2.1
+  version: 0.18.0
+  origversion: 0.18.0-1+rpi1
   status: outdated
   maintainers:
     - aelmahmoudy@users.sourceforge.net
   categories:
     - web
-- repo: alpine_3_18
-  subrepo: main
-  srcname: elinks
-  binname: elinks-doc
-  visiblename: elinks-doc
-  version: 0.16.1.1
-  origversion: 0.16.1.1-r0
-  status: outdated
-  summary: Advanced and well-established feature-rich text mode web browser (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
-- repo: alpine_3_18
-  subrepo: main
-  srcname: elinks
-  binname: elinks-lang
-  visiblename: elinks-lang
-  version: 0.16.1.1
-  origversion: 0.16.1.1-r0
-  status: outdated
-  summary: Languages for package elinks
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
-- repo: alpine_3_19
-  subrepo: main
-  srcname: elinks
-  binname: elinks
-  visiblename: elinks
-  version: 0.16.1.1
-  origversion: 0.16.1.1-r0
-  status: outdated
-  summary: Advanced and well-established feature-rich text mode web browser
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
-- repo: alpine_3_19
-  subrepo: main
-  srcname: elinks
-  binname: elinks-doc
-  visiblename: elinks-doc
-  version: 0.16.1.1
-  origversion: 0.16.1.1-r0
-  status: outdated
-  summary: Advanced and well-established feature-rich text mode web browser (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
 - repo: alpine_3_19
   subrepo: main
   srcname: elinks
@@ -172,6 +230,17 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND MPL-1.1
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: elinks
+  binname: elinks
+  visiblename: elinks
+  version: 0.20.0
+  origversion: 0.20.0-2
+  status: outdated
+  summary: Advanced feature-rich text-mode web browser
+  licenses:
+    - GPL-2.0-only
 - repo: alpine_3_20
   subrepo: main
   srcname: elinks
@@ -385,9 +454,9 @@
   srcname: elinks
   binname: elinks
   visiblename: elinks
-  version: 0.20.0
-  origversion: 0.20.0-r1
-  status: outdated
+  version: 0.20.1
+  origversion: 0.20.1-r0
+  status: newest
   summary: Advanced and well-established feature-rich text mode web browser
   maintainers:
     - hannes@hannesbraun.net
@@ -398,9 +467,9 @@
   srcname: elinks
   binname: elinks-doc
   visiblename: elinks-doc
-  version: 0.20.0
-  origversion: 0.20.0-r1
-  status: outdated
+  version: 0.20.1
+  origversion: 0.20.1-r0
+  status: newest
   summary: Advanced and well-established feature-rich text mode web browser (documentation)
   maintainers:
     - hannes@hannesbraun.net
@@ -411,9 +480,9 @@
   srcname: elinks
   binname: elinks-lang
   visiblename: elinks-lang
-  version: 0.20.0
-  origversion: 0.20.0-r1
-  status: outdated
+  version: 0.20.1
+  origversion: 0.20.1-r0
+  status: newest
   summary: Languages for package elinks
   maintainers:
     - hannes@hannesbraun.net
@@ -435,30 +504,26 @@
     - GPLv2
   categories:
     - Networking/WWW
-- repo: raspbian_stable
-  subrepo: main
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: elinks
-  binnames:
-    - elinks
-    - elinks-data
-    - elinks-doc
+  binname: elinks
   visiblename: elinks
-  version: 0.18.0
-  origversion: 0.18.0-1+rpi1
-  status: outdated
-  maintainers:
-    - aelmahmoudy@users.sourceforge.net
-  categories:
-    - web
+  version: 0.20.1
+  origversion: 0.20.1-1
+  status: newest
+  summary: Advanced feature-rich text-mode web browser
+  licenses:
+    - GPL-2.0-only
 - repo: altsisyphus
   srcname: elinks
   binnames:
     - elinks
     - elinks-debuginfo
   visiblename: elinks
-  version: 0.20.0
-  origversion: 0.20.0-alt2
-  status: outdated
+  version: 0.20.1
+  origversion: 0.20.1-alt2
+  status: newest
   summary: Lynx-like text WWW browser with many features
   maintainers:
     - shad@altlinux.org
@@ -496,9 +561,9 @@
   srcname: elinks
   binname: elinks
   visiblename: elinks
-  version: 0.20.0
-  origversion: 0.20.0-2
-  status: outdated
+  version: 0.20.1
+  origversion: 0.20.1-1
+  status: newest
   summary: Advanced feature-rich text-mode web browser
   licenses:
     - GPL-2.0-only
@@ -519,9 +584,9 @@
   srcname: elinks
   binname: elinks
   visiblename: elinks
-  version: 0.20.0
-  origversion: 0.20.0-2
-  status: outdated
+  version: 0.20.1
+  origversion: 0.20.1-1
+  status: newest
   summary: Advanced feature-rich text-mode web browser
   licenses:
     - GPL-2.0-only
@@ -681,6 +746,36 @@
   visiblename: elinks
   version: 0.13.2
   origversion: 0.13.2-deepin1
+  status: outdated
+  maintainers:
+    - aelmahmoudy@users.sourceforge.net
+  categories:
+    - web
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: elinks
+  binnames:
+    - elinks
+    - elinks-data
+    - elinks-doc
+  visiblename: elinks
+  version: 0.13.2
+  origversion: 0.13.2-1
+  status: outdated
+  maintainers:
+    - aelmahmoudy@users.sourceforge.net
+  categories:
+    - web
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: elinks
+  binnames:
+    - elinks
+    - elinks-data
+    - elinks-doc
+  visiblename: elinks
+  version: 0.19.1
+  origversion: 0.19.1-2.1
   status: outdated
   maintainers:
     - aelmahmoudy@users.sourceforge.net
@@ -920,55 +1015,6 @@
     - GPL-2
   categories:
     - www-client
-- repo: gnuguix
-  srcname: elinks
-  binname: elinks
-  visiblename: elinks
-  version: 0.19.1
-  origversion: null
-  status: outdated
-  summary: Advanced text mode web browser
-- repo: gobolinux
-  srcname: Elinks
-  visiblename: Elinks
-  version: 0.11.7
-  origversion: null
-  status: outdated
-  summary: An enhanced version of Links, a text-based web browser
-  licenses:
-    - GNU General Public License version 2
-- repo: haikuports_master
-  srcname: www-client/elinks
-  visiblename: www-client/elinks
-  version: 0.19.1
-  origversion: null
-  status: outdated
-  categories:
-    - www-client
-- repo: kali_rolling
-  subrepo: main
-  srcname: elinks
-  binnames:
-    - elinks
-    - elinks-data
-    - elinks-doc
-  visiblename: elinks
-  version: 0.19.1
-  origversion: 0.19.1-2.1
-  status: outdated
-  maintainers:
-    - aelmahmoudy@users.sourceforge.net
-  categories:
-    - web
-- repo: kiss_community
-  subrepo: community
-  srcname: elinks
-  visiblename: elinks
-  version: 0.19.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - ben@bvnf.space
 - repo: liguros_stable
   srcname: www-client/elinks
   visiblename: www-client/elinks
@@ -1011,17 +1057,6 @@
     - GPL-2
   categories:
     - www-client
-- repo: nix_stable_25_05
-  srcname: elinks
-  visiblename: elinks
-  version: 0.18.0
-  origversion: null
-  status: outdated
-  summary: Full-featured text-mode web browser
-  maintainers:
-    - iblech@speicherleck.de
-  licenses:
-    - GPL-2.0
 - repo: liguros_develop
   srcname: www-client/elinks
   visiblename: www-client/elinks
@@ -1079,20 +1114,6 @@
   categories:
     - www-client
 - repo: macports
-  srcname: www/elinks
-  binname: elinks
-  visiblename: elinks
-  version: 0.11.7
-  origversion: null
-  status: legacy
-  summary: text mode web browser
-  maintainers:
-    - nomaintainer@macports.org
-  licenses:
-    - GPL-2
-  categories:
-    - www
-- repo: macports
   srcname: www/elinks-devel
   binname: elinks-devel
   visiblename: elinks-devel
@@ -1100,6 +1121,20 @@
   origversion: null
   status: outdated
   summary: Full-Featured Text WWW Browser
+  maintainers:
+    - nomaintainer@macports.org
+  licenses:
+    - GPL-2
+  categories:
+    - www
+- repo: macports
+  srcname: www/elinks
+  binname: elinks
+  visiblename: elinks
+  version: 0.11.7
+  origversion: null
+  status: legacy
+  summary: text mode web browser
   maintainers:
     - nomaintainer@macports.org
   licenses:
@@ -1126,55 +1161,22 @@
   binnames:
     - elinks
   visiblename: elinks
-  version: 0.19.1
-  origversion: 0.19.1-1.mga10
-  status: outdated
+  version: 0.20.1
+  origversion: 0.20.1-1.mga11
+  status: newest
   summary: Lynx-like text WWW browser
   licenses:
     - GPLv2
   categories:
     - Networking/WWW
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: elinks
-  binname: elinks
-  visiblename: elinks
-  version: 0.20.0
-  origversion: 0.20.0-2
-  status: outdated
-  summary: Advanced feature-rich text-mode web browser
-  licenses:
-    - GPL-2.0-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: elinks
-  binname: elinks
-  visiblename: elinks
-  version: 0.20.0
-  origversion: 0.20.0-2
-  status: outdated
-  summary: Advanced feature-rich text-mode web browser
-  licenses:
-    - GPL-2.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: elinks
-  binname: elinks
-  visiblename: elinks
-  version: 0.20.0
-  origversion: 0.20.0-2
-  status: outdated
-  summary: Advanced feature-rich text-mode web browser
-  licenses:
-    - GPL-2.0-only
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: elinks
   binname: elinks
   visiblename: elinks
-  version: 0.20.0
-  origversion: 0.20.0-4
-  status: outdated
+  version: 0.20.1
+  origversion: 0.20.1-1
+  status: newest
   summary: Full-Featured Text WWW Browser (net-utils)
   licenses:
     - spdx:GPL-2.0-or-later
@@ -1202,6 +1204,28 @@
   maintainers:
     - iblech@speicherleck.de
     - gebner@gebner.org
+  licenses:
+    - GPL-2.0
+- repo: nix_stable_25_05
+  srcname: elinks
+  visiblename: elinks
+  version: 0.18.0
+  origversion: null
+  status: outdated
+  summary: Full-featured text-mode web browser
+  maintainers:
+    - iblech@speicherleck.de
+  licenses:
+    - GPL-2.0
+- repo: nix_stable_25_11
+  srcname: elinks
+  visiblename: elinks
+  version: 0.18.0
+  origversion: null
+  status: outdated
+  summary: Full-featured text-mode web browser
+  maintainers:
+    - iblech@speicherleck.de
   licenses:
     - GPL-2.0
 - repo: nix_stable_26_05
@@ -1288,7 +1312,18 @@
   visiblename: elinks
   version: 0.19.1
   origversion: null
-  status: outdated
+  status: legacy
+  summary: advanced text-mode WWW browser
+  categories:
+    - Applications/Internet
+- repo: openindiana
+  subrepo: hipster
+  srcname: elinks
+  binname: web/browser/elinks
+  visiblename: elinks
+  version: 0.20.1
+  origversion: null
+  status: newest
   summary: advanced text-mode WWW browser
   categories:
     - Applications/Internet
@@ -1309,22 +1344,6 @@
     - web
 - repo: openmamba
   subrepo: base
-  srcname: elinks
-  binnames:
-    - elinks
-  visiblename: elinks
-  version: 0.20.0
-  origversion: 0.20.0-1mamba
-  status: legacy
-  summary: An advanced and well-established feature-rich text mode web browser
-  maintainers:
-    - silvan@openmamba.org
-  licenses:
-    - GPL
-  categories:
-    - Applications/Web
-- repo: openmamba
-  subrepo: devel-makedist
   srcname: elinks
   binnames:
     - elinks
@@ -1441,7 +1460,7 @@
     - elinks-debugsource
   visiblename: elinks
   version: 0.20.0
-  origversion: 0.20.0-39.8
+  origversion: 0.20.0-39.9
   status: outdated
   summary: An advanced and well-established feature-rich text mode web browser
   licenses:
@@ -1464,21 +1483,6 @@
   categories:
     - web
 - repo: parrot
-  subrepo: parrot-updates/main
-  srcname: elinks
-  binnames:
-    - elinks
-    - elinks-data
-    - elinks-doc
-  visiblename: elinks
-  version: 0.18.0
-  origversion: 0.18.0-1
-  status: outdated
-  maintainers:
-    - aelmahmoudy@users.sourceforge.net
-  categories:
-    - web
-- repo: parrot
   subrepo: parrot/main
   srcname: elinks
   binnames:
@@ -1493,15 +1497,6 @@
     - aelmahmoudy@users.sourceforge.net
   categories:
     - web
-- repo: pclinuxos
-  srcname: elinks
-  visiblename: elinks
-  version: 0.11.7
-  origversion: 0.11.7-1pclos2012
-  status: outdated
-  summary: Lynx-like text WWW browser
-  categories:
-    - Networking/WWW
 - repo: pkgsrc_2026_2
   srcname: www/elinks
   binname: elinks
@@ -1531,7 +1526,7 @@
   binname: elinks
   visiblename: www/elinks
   version: 0.20.0
-  origversion: null
+  origversion: 0.20.0nb1
   status: outdated
   summary: Feature-rich text mode web browser
   maintainers:
@@ -1727,9 +1722,9 @@
 - repo: t2
   srcname: elinks
   visiblename: elinks
-  version: 0.20.0
+  version: 0.20.1
   origversion: null
-  status: outdated
+  status: newest
   summary: An advanced text mode web browser
   maintainers:
     - baldzius@gmail.com
@@ -1940,12 +1935,29 @@
 - repo: wikidata
   srcname: Q1151159
   visiblename: ELinks
-  version: 0.20.0
+  version: 0.20.1
   origversion: null
-  status: outdated
+  status: newest
   summary: text-based web browser
   licenses:
     - GNU General Public License, version 2.0
+- repo: openeuler_24_03_lts_sp1
+  srcname: elinks
+  binnames:
+    - elinks
+    - elinks-help
+    - elinks-debuginfo
+    - elinks-debugsource
+  visiblename: elinks
+  version: "0.12"
+  origversion: 0.12-4.oe2403sp1
+  status: outdated
+  summary: A text-mode Web browser
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: amazon_1
   subrepo: main
   srcname: elinks
@@ -2063,23 +2075,6 @@
   visiblename: elinks
   version: "0.12"
   origversion: 0.12-4.oe2403
-  status: outdated
-  summary: A text-mode Web browser
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_24_03_lts_sp1
-  srcname: elinks
-  binnames:
-    - elinks
-    - elinks-help
-    - elinks-debuginfo
-    - elinks-debugsource
-  visiblename: elinks
-  version: "0.12"
-  origversion: 0.12-4.oe2403sp1
   status: outdated
   summary: A text-mode Web browser
   licenses:
